@@ -1,1 +1,1 @@
-# discord nitro rickroll thing idk
+# discord nitro lol
